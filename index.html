@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arabica Coffee</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f5f0;
+    color:#222;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=2000');
+    background-size:cover;
+    background-position:center;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+    position:fixed;
+    width:100%;
+    z-index:1000;
+    transition:.3s;
+}
+
+nav.scrolled{
+    background:#2d1f18;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.hero{
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:700px;
+}
+
+.btn{
+    margin-top:30px;
+    display:inline-block;
+    padding:15px 35px;
+    background:#c08b5c;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+}
+
+section{
+    padding:100px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:45px;
+    color:#4b2e22;
+}
+
+.title p{
+    color:#777;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#8b5e3c;
+    font-size:24px;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.about{
+    background:white;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about h3{
+    font-size:40px;
+    color:#4b2e22;
+    margin-bottom:20px;
+}
+
+.about p{
+    line-height:1.8;
+    color:#666;
+}
+
+footer{
+    background:#2d1f18;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.about-container{
+    grid-template-columns:1fr;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav id="navbar">
+<div class="logo">☕ Arabica</div>
+
+<ul>
+<li><a href="#coffee">Cafés</a></li>
+<li><a href="#cold">Boissons</a></li>
+<li><a href="#dessert">Desserts</a></li>
+<li><a href="#about">À propos</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>Arabica Coffee House</h1>
+<p>Des grains sélectionnés avec soin pour créer une expérience café exceptionnelle.</p>
+<a href="#coffee" class="btn">Découvrir le menu</a>
+</div>
+
+</header>
+
+<section id="coffee">
+
+<div class="title">
+<h2>Nos Cafés</h2>
+<p>Les incontournables de notre coffee shop</p>
+</div>
+
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200">
+<div class="card-content">
+<h3>Latte</h3>
+<p>Café doux avec mousse de lait crémeuse.</p>
+<div class="price">25 DH</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200">
+<div class="card-content">
+<h3>Espresso</h3>
+<p>Intense, riche et aromatique.</p>
+<div class="price">15 DH</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200">
+<div class="card-content">
+<h3>Cappuccino</h3>
+<p>Le parfait équilibre entre café et mousse.</p>
+<div class="price">22 DH</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="cold">
+
+<div class="title">
+<h2>Boissons Froides</h2>
+<p>Fraîches et rafraîchissantes</p>
+</div>
+
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=1200">
+<div class="card-content">
+<h3>Iced Latte</h3>
+<p>Un latte glacé parfait pour l'été.</p>
+<div class="price">30 DH</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=1200">
+<div class="card-content">
+<h3>Cold Brew</h3>
+<p>Infusé lentement pour un goût unique.</p>
+<div class="price">32 DH</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=1200">
+<div class="card-content">
+<h3>Frappé</h3>
+<p>Crémeux, glacé et gourmand.</p>
+<div class="price">35 DH</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="dessert">
+
+<div class="title">
+<h2>Desserts</h2>
+<p>Pour accompagner votre café</p>
+</div>
+
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1200">
+<div class="card-content">
+<h3>Croissant</h3>
+<p>Pur beurre, croustillant.</p>
+<div class="price">12 DH</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=1200">
+<div class="card-content">
+<h3>Muffin Chocolat</h3>
+<p>Moelleux et généreux.</p>
+<div class="price">18 DH</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1200">
+<div class="card-content">
+<h3>Cheesecake</h3>
+<p>Crémeux et délicieux.</p>
+<div class="price">25 DH</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<div class="about-container">
+
+<img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1500">
+
+<div>
+<h3>Notre Histoire</h3>
+<p>
+Chez Arabica Coffee, nous croyons que chaque tasse raconte une histoire.
+Nous sélectionnons les meilleurs grains et préparons chaque boisson avec passion.
+Notre mission est d'offrir un lieu chaleureux où les amateurs de café peuvent se retrouver et profiter d'une expérience unique.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<h3>☕ Arabica Coffee House</h3>
+<p>Ouvert tous les jours de 8h à 23h</p>
+<p>Fès, Maroc</p>
+</footer>
+
+<script>
+window.addEventListener("scroll",()=>{
+    const nav=document.getElementById("navbar");
+    nav.classList.toggle("scrolled",window.scrollY>50);
+});
+
+const cards=document.querySelectorAll(".card");
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.animate(
+[
+{opacity:0,transform:"translateY(40px)"},
+{opacity:1,transform:"translateY(0)"}
+],
+{
+duration:700,
+fill:"forwards"
+}
+);
+}
+});
+});
+
+cards.forEach(card=>observer.observe(card));
+</script>
+
+</body>
+</html>
